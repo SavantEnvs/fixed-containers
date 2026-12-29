@@ -1,0 +1,10 @@
+project: savantenvs/fixed-containers
+target: fuzz_raw_view
+duration: 300
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_raw_view/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_raw_view
+    libfuzzer: true
+    timeout: 5

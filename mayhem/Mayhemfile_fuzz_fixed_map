@@ -1,0 +1,10 @@
+project: savantenvs/fixed-containers
+target: fuzz_fixed_map
+duration: 300
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_fixed_map/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_fixed_map
+    libfuzzer: true
+    timeout: 5

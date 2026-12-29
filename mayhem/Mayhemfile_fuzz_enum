@@ -1,0 +1,10 @@
+project: savantenvs/fixed-containers
+target: fuzz_enum
+duration: 300
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_enum/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_enum
+    libfuzzer: true
+    timeout: 5
